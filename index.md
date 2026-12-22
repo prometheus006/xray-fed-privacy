@@ -1,35 +1,43 @@
-# Xray Fed — Privacy Policy / Gizlilik Politikası
+# Xray Macro Rates — Privacy Policy / Gizlilik Politikası
 
 Last updated / Son güncelleme: 22 December 2026
 
 ## English
 
-Xray Fed displays economic and market data. It has no accounts, no trading features and no server operated by the developer.
+**Summary.** Xray Macro Rates does not ask for an account, e-mail, phone number or name. The app displays economic and market data for information only. It has no trading features and no server operated by the developer. The developer collects no data.
 
-**What the developer collects:** nothing. There is no analytics, advertising or tracking SDK, and no data is sent to the developer.
+**Data kept on your device.** App settings (language, refresh interval, haptics, last opened screen), cached data and anything you type into the app. None of it is sent to the developer.
 
-**What stays on your device:** app settings (language, refresh interval, haptics, last opened screen), cached data, and anything you type into the app's settings. Deleting the app removes it.
+**Connections to third parties.** The app requests data directly from data providers, news services and a translation service (Google Translate, for headlines). These services receive your IP address and the request itself, including search terms you enter. Their own privacy policies apply.
 
-**Connections to third parties:** the app requests data directly from its sources, for example the Federal Reserve, U.S. Treasury, SEC, CFTC, market data and news providers, prediction markets, and Google Translate for translating headlines. These services receive your IP address and the request itself (including search terms you enter). Keys you enter for a service are sent only to that service. Their own privacy policies apply.
+**Retention and deletion.** Deleting the app removes all data it stored on your device. The developer holds nothing to delete.
 
-**Children:** the app is not directed at children and collects no personal data.
+**Permissions.** The app does not use location, camera, microphone, contacts or photos.
 
-**Changes:** updates are published on this page.
+**Tracking and advertising.** No advertising, no analytics or tracking tools, no sale of data.
 
-**Contact:** open an issue at https://github.com/prometheus006/xray-fed-privacy/issues (issues are public, do not include personal information).
+**Children.** The app is not directed at children and collects no personal data.
+
+**Your rights and contact.** For questions about privacy: ennlabsterminal@gmail.com. Publisher: EnnLabs.
+
+**Changes.** If this policy changes, it is announced on this page and in the app's release notes.
 
 ## Türkçe
 
-Xray Fed ekonomik verileri ve piyasa verilerini gösterir. Hesap açma, alım satım özelliği ve geliştiriciye ait bir sunucu yoktur.
+**Özet.** Xray Macro Rates hesap, e-posta, telefon veya ad istemez. Uygulama ekonomik verileri ve piyasa verilerini yalnızca bilgi amaçlı gösterir. Alım satım özelliği ve geliştiriciye ait bir sunucu yoktur. Geliştirici hiçbir veri toplamaz.
 
-**Geliştiricinin topladığı veri:** yok. Analiz, reklam veya izleme aracı bulunmaz; geliştiriciye hiçbir veri gönderilmez.
+**Cihazında kalan veri.** Uygulama ayarları (dil, yenileme aralığı, titreşim, son açılan ekran), önbelleğe alınan veriler ve uygulamaya yazdıkların. Bunların hiçbiri geliştiriciye gönderilmez.
 
-**Cihazında kalanlar:** uygulama ayarları (dil, yenileme aralığı, titreşim, son açılan ekran), önbelleğe alınan veriler ve uygulama ayarlarına yazdıkların. Uygulamayı silmek bunları kaldırır.
+**Üçüncü taraf bağlantıları.** Uygulama verileri doğrudan veri sağlayıcılardan, haber hizmetlerinden ve bir çeviri hizmetinden (başlıklar için Google Çeviri) ister. Bu hizmetler IP adresini ve yazdığın arama terimleri dahil isteğin kendisini görür. Kendi gizlilik politikaları geçerlidir.
 
-**Üçüncü taraf bağlantıları:** uygulama verileri doğrudan kaynaklarından ister; örneğin ABD Merkez Bankası (Fed), ABD Hazinesi, SEC, CFTC, piyasa verisi ve haber sağlayıcıları, tahmin piyasaları ve başlık çevirisi için Google Çeviri. Bu hizmetler IP adresini ve isteğin kendisini (yazdığın arama terimleri dahil) görür. Bir hizmet için girdiğin anahtar yalnızca o hizmete gönderilir. Bu hizmetlerin kendi gizlilik politikaları geçerlidir.
+**Saklama ve silme.** Uygulamayı silmek, cihazında sakladığı her şeyi kaldırır. Geliştiricide silinecek bir veri yoktur.
 
-**Çocuklar:** uygulama çocuklara yönelik değildir ve kişisel veri toplamaz.
+**İzinler.** Uygulama konum, kamera, mikrofon, rehber veya fotoğraf kullanmaz.
 
-**Değişiklikler:** güncellemeler bu sayfada yayınlanır.
+**Takip ve reklam.** Reklam, analiz veya izleme aracı ve veri satışı yoktur.
 
-**İletişim:** https://github.com/prometheus006/xray-fed-privacy/issues adresinde kayıt aç (kayıtlar herkese açıktır, kişisel bilgi yazma).
+**Çocuklar.** Uygulama çocuklara yönelik değildir ve kişisel veri toplamaz.
+
+**Hakların ve iletişim.** Gizlilikle ilgili sorular için: ennlabsterminal@gmail.com. Yayıncı: EnnLabs.
+
+**Değişiklik.** Politika değişirse bu sayfada ve uygulama sürüm notunda duyurulur.
