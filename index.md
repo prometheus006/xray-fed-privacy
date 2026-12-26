@@ -1,5 +1,13 @@
 # Xray Macro Rates — Privacy Policy / Gizlilik Politikası
 
+## Support / Destek
+
+Questions, problems or suggestions about the app: [ennlabsterminal@gmail.com](mailto:ennlabsterminal@gmail.com). Please include your device model and app version.
+
+Uygulamayla ilgili soru, sorun ve önerilerin için: [ennlabsterminal@gmail.com](mailto:ennlabsterminal@gmail.com). Cihaz modelini ve uygulama sürümünü de yaz.
+
+## Privacy / Gizlilik
+
 Last updated / Son güncelleme: 22 December 2026
 
 ## English
