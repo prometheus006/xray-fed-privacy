@@ -8,7 +8,7 @@ Uygulamayla ilgili soru, sorun ve önerilerin için: [ennlabsterminal@gmail.com]
 
 ## Privacy / Gizlilik
 
-Last updated / Son güncelleme: 22 December 2026
+Last updated / Son güncelleme: 28 December 2026
 
 ## English
 
@@ -16,7 +16,7 @@ Last updated / Son güncelleme: 22 December 2026
 
 **Data kept on your device.** App settings (language, refresh interval, haptics, last opened screen), cached data and anything you type into the app. None of it is sent to the developer.
 
-**Connections to third parties.** The app requests data directly from data providers, news services and a translation service (Google Translate, for headlines). These services receive your IP address and the request itself, including search terms you enter. Their own privacy policies apply.
+**Connections to third parties.** The app requests data directly from data providers, official institutions that publish news, and a translation service (Google Translate, for headlines). When you tap a news item, the institution's own page opens inside the app; that site may use its own cookies. These services receive your IP address and the request itself, including search terms you enter. Their own privacy policies apply.
 
 **Retention and deletion.** Deleting the app removes all data it stored on your device. The developer holds nothing to delete.
 
@@ -36,7 +36,7 @@ Last updated / Son güncelleme: 22 December 2026
 
 **Cihazında kalan veri.** Uygulama ayarları (dil, yenileme aralığı, titreşim, son açılan ekran), önbelleğe alınan veriler ve uygulamaya yazdıkların. Bunların hiçbiri geliştiriciye gönderilmez.
 
-**Üçüncü taraf bağlantıları.** Uygulama verileri doğrudan veri sağlayıcılardan, haber hizmetlerinden ve bir çeviri hizmetinden (başlıklar için Google Çeviri) ister. Bu hizmetler IP adresini ve yazdığın arama terimleri dahil isteğin kendisini görür. Kendi gizlilik politikaları geçerlidir.
+**Üçüncü taraf bağlantıları.** Uygulama verileri doğrudan veri sağlayıcılardan, haber yayımlayan resmî kurumlardan ve bir çeviri hizmetinden (başlıklar için Google Çeviri) ister. Bir habere dokununca kurumun kendi sayfası uygulama içinde açılır; o site kendi çerezlerini kullanabilir. Bu hizmetler IP adresini ve yazdığın arama terimleri dahil isteğin kendisini görür. Kendi gizlilik politikaları geçerlidir.
 
 **Saklama ve silme.** Uygulamayı silmek, cihazında sakladığı her şeyi kaldırır. Geliştiricide silinecek bir veri yoktur.
 
