@@ -22,7 +22,7 @@ Last updated / Son güncelleme: 30 December 2026
 
 **Subscription.** Xray Macro Pro is sold as an auto-renewing subscription through Apple. Apple processes the payment; the developer never receives your name, card or bank details. The app only asks Apple on your device whether a subscription is active.
 
-**Notifications.** If you allow notifications, price alerts and signals are generated on your device. No push server is used and no device token is sent to the developer. You can turn them off in iPhone Settings.
+**Notifications.** If you allow notifications, price alerts are generated on your device. No push server is used and no device token is sent to the developer. You can turn them off in iPhone Settings.
 
 **Permissions.** The app does not use location, camera, microphone, contacts or photos.
 
@@ -46,7 +46,7 @@ Last updated / Son güncelleme: 30 December 2026
 
 **Abonelik.** Xray Macro Pro, Apple üzerinden kendiliğinden yenilenen abonelik olarak satılır. Ödemeyi Apple alır; geliştiriciye adın, kart veya banka bilgin gelmez. Uygulama yalnız cihazında Apple'a aboneliğin etkin olup olmadığını sorar.
 
-**Bildirimler.** Bildirimlere izin verirsen fiyat alarmları ve sinyaller cihazında üretilir. Bildirim sunucusu kullanılmaz, geliştiriciye cihaz kimliği gönderilmez. iPhone Ayarlar'dan kapatabilirsin.
+**Bildirimler.** Bildirimlere izin verirsen fiyat alarmları cihazında üretilir. Bildirim sunucusu kullanılmaz, geliştiriciye cihaz kimliği gönderilmez. iPhone Ayarlar'dan kapatabilirsin.
 
 **İzinler.** Uygulama konum, kamera, mikrofon, rehber veya fotoğraf kullanmaz.
 
