@@ -1,4 +1,4 @@
-# Xray Macro Rates — Privacy Policy / Gizlilik Politikası
+# Xray Macro — Privacy Policy / Gizlilik Politikası
 
 ## Support / Destek
 
@@ -8,17 +8,21 @@ Uygulamayla ilgili soru, sorun ve önerilerin için: [ennlabsterminal@gmail.com]
 
 ## Privacy / Gizlilik
 
-Last updated / Son güncelleme: 28 December 2026
+Last updated / Son güncelleme: 30 December 2026
 
 ## English
 
-**Summary.** Xray Macro Rates does not ask for an account, e-mail, phone number or name. The app displays economic and market data for information only. It has no trading features and no server operated by the developer. The developer collects no data.
+**Summary.** Xray Macro does not ask for an account, e-mail, phone number or name. The app displays economic and market data for information only. It has no trading features and no server operated by the developer. The developer collects no data.
 
 **Data kept on your device.** App settings (language, refresh interval, haptics, last opened screen), cached data and anything you type into the app. None of it is sent to the developer.
 
-**Connections to third parties.** The app requests data directly from data providers, official institutions that publish news, and a translation service (Google Translate, for headlines). When you tap a news item, the institution's own page opens inside the app; that site may use its own cookies. These services receive your IP address and the request itself, including search terms you enter. Their own privacy policies apply.
+**Connections to third parties.** The app requests data directly from data providers (for example Hyperliquid, Yahoo Finance, CoinGecko and Wikimedia), from the U.S. SEC and other public agencies and central banks, from news sources, and from a translation service (Google Translate, for headlines). When you tap a news item, the institution's own page opens inside the app; that site may use its own cookies. These services receive your IP address and the request itself, including search terms you enter. Their own privacy policies apply.
 
 **Retention and deletion.** Deleting the app removes all data it stored on your device. The developer holds nothing to delete.
+
+**Subscription.** Xray Macro Pro is sold as an auto-renewing subscription through Apple. Apple processes the payment; the developer never receives your name, card or bank details. The app only asks Apple on your device whether a subscription is active.
+
+**Notifications.** If you allow notifications, price alerts and signals are generated on your device. No push server is used and no device token is sent to the developer. You can turn them off in iPhone Settings.
 
 **Permissions.** The app does not use location, camera, microphone, contacts or photos.
 
@@ -32,13 +36,17 @@ Last updated / Son güncelleme: 28 December 2026
 
 ## Türkçe
 
-**Özet.** Xray Macro Rates hesap, e-posta, telefon veya ad istemez. Uygulama ekonomik verileri ve piyasa verilerini yalnızca bilgi amaçlı gösterir. Alım satım özelliği ve geliştiriciye ait bir sunucu yoktur. Geliştirici hiçbir veri toplamaz.
+**Özet.** Xray Macro hesap, e-posta, telefon veya ad istemez. Uygulama ekonomik verileri ve piyasa verilerini yalnızca bilgi amaçlı gösterir. Alım satım özelliği ve geliştiriciye ait bir sunucu yoktur. Geliştirici hiçbir veri toplamaz.
 
 **Cihazında kalan veri.** Uygulama ayarları (dil, yenileme aralığı, titreşim, son açılan ekran), önbelleğe alınan veriler ve uygulamaya yazdıkların. Bunların hiçbiri geliştiriciye gönderilmez.
 
-**Üçüncü taraf bağlantıları.** Uygulama verileri doğrudan veri sağlayıcılardan, haber yayımlayan resmî kurumlardan ve bir çeviri hizmetinden (başlıklar için Google Çeviri) ister. Bir habere dokununca kurumun kendi sayfası uygulama içinde açılır; o site kendi çerezlerini kullanabilir. Bu hizmetler IP adresini ve yazdığın arama terimleri dahil isteğin kendisini görür. Kendi gizlilik politikaları geçerlidir.
+**Üçüncü taraf bağlantıları.** Uygulama verileri doğrudan veri sağlayıcılardan (örneğin Hyperliquid, Yahoo Finance, CoinGecko ve Wikimedia), ABD SEC ile diğer kamu kurumlarından ve merkez bankalarından, haber kaynaklarından ve bir çeviri hizmetinden (başlıklar için Google Çeviri) ister. Bir habere dokununca kurumun kendi sayfası uygulama içinde açılır; o site kendi çerezlerini kullanabilir. Bu hizmetler IP adresini ve yazdığın arama terimleri dahil isteğin kendisini görür. Kendi gizlilik politikaları geçerlidir.
 
 **Saklama ve silme.** Uygulamayı silmek, cihazında sakladığı her şeyi kaldırır. Geliştiricide silinecek bir veri yoktur.
+
+**Abonelik.** Xray Macro Pro, Apple üzerinden kendiliğinden yenilenen abonelik olarak satılır. Ödemeyi Apple alır; geliştiriciye adın, kart veya banka bilgin gelmez. Uygulama yalnız cihazında Apple'a aboneliğin etkin olup olmadığını sorar.
+
+**Bildirimler.** Bildirimlere izin verirsen fiyat alarmları ve sinyaller cihazında üretilir. Bildirim sunucusu kullanılmaz, geliştiriciye cihaz kimliği gönderilmez. iPhone Ayarlar'dan kapatabilirsin.
 
 **İzinler.** Uygulama konum, kamera, mikrofon, rehber veya fotoğraf kullanmaz.
 
