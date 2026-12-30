@@ -1,4 +1,4 @@
-# Xray Macro — Privacy Policy / Gizlilik Politikası
+# Xray Macro Rates — Privacy Policy / Gizlilik Politikası
 
 ## Support / Destek
 
@@ -12,7 +12,7 @@ Last updated / Son güncelleme: 30 December 2026
 
 ## English
 
-**Summary.** Xray Macro does not ask for an account, e-mail, phone number or name. The app displays economic and market data for information only. It has no trading features and no server operated by the developer. The developer collects no data.
+**Summary.** Xray Macro Rates does not ask for an account, e-mail, phone number or name. The app displays economic and market data for information only. It has no trading features and no server operated by the developer. The developer collects no data.
 
 **Data kept on your device.** App settings (language, refresh interval, haptics, last opened screen), cached data and anything you type into the app. None of it is sent to the developer.
 
@@ -36,7 +36,7 @@ Last updated / Son güncelleme: 30 December 2026
 
 ## Türkçe
 
-**Özet.** Xray Macro hesap, e-posta, telefon veya ad istemez. Uygulama ekonomik verileri ve piyasa verilerini yalnızca bilgi amaçlı gösterir. Alım satım özelliği ve geliştiriciye ait bir sunucu yoktur. Geliştirici hiçbir veri toplamaz.
+**Özet.** Xray Macro Rates hesap, e-posta, telefon veya ad istemez. Uygulama ekonomik verileri ve piyasa verilerini yalnızca bilgi amaçlı gösterir. Alım satım özelliği ve geliştiriciye ait bir sunucu yoktur. Geliştirici hiçbir veri toplamaz.
 
 **Cihazında kalan veri.** Uygulama ayarları (dil, yenileme aralığı, titreşim, son açılan ekran), önbelleğe alınan veriler ve uygulamaya yazdıkların. Bunların hiçbiri geliştiriciye gönderilmez.
 
